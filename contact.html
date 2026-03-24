@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | NovaForge Studio</title>
+  <meta name="description" content="Contact page for the marketing website." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">N</span>
+        <span class="brand-text">NovaForge Studio</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="projects.html">Projects</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" aria-current="page" class="nav-cta">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero reveal">
+        <p class="eyebrow">Contact</p>
+        <h1>Let’s build something that actually gets attention.</h1>
+        <p class="lead">Send a message, ask for a quote, or tell us what kind of pages you want to create.</p>
+      </section>
+
+      <section class="section contact-layout reveal">
+        <form class="contact-form">
+          <label>
+            Name
+            <input type="text" placeholder="Your name" />
+          </label>
+          <label>
+            Email
+            <input type="email" placeholder="you@example.com" />
+          </label>
+          <label>
+            Project Type
+            <select>
+              <option>Portfolio Website</option>
+              <option>Services Page</option>
+              <option>Case Study</option>
+              <option>Full Website</option>
+            </select>
+          </label>
+          <label>
+            Message
+            <textarea rows="6" placeholder="Tell us about your project..."></textarea>
+          </label>
+          <button class="btn btn-primary" type="submit">Send Inquiry</button>
+        </form>
+
+        <aside class="contact-info">
+          <div class="info-card">
+            <h3>Email</h3>
+            <p>hello@novaforge.studio</p>
+          </div>
+          <div class="info-card">
+            <h3>Response Time</h3>
+            <p>Usually within 1 business day.</p>
+          </div>
+          <div class="info-card">
+            <h3>What to include</h3>
+            <p>Tell us your goal, your audience, and the pages you want most.</p>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 NovaForge Studio</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="services.html">Services</a>
+      </div>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
